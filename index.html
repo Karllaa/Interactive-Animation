@@ -1,13 +1,10 @@
-
 <!DOCTYPE html>
-<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Red Pen</title>
+<title>The Letter</title>
 
 <style>
-
 body {
     margin: 0;
     background: #ffffff;
@@ -154,6 +151,13 @@ footer {
     padding: 25px;
     font-size: 12px;
 }
+
+.comic-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
 </style>
 </head>
 
@@ -171,28 +175,30 @@ footer {
 
 <div class="panel">
 
-
-
     <div>
-    " Willow needs to know what's going on here, after all its been so long
-    since she wrote to me she must be wondering how her family and I are doing, 
+    "Willow needs to know what's going on here, after all its been so long
+    since she wrote to me she must be wondering how her family and I are doing,
     she was one of the lucky ones who were able to escape this. But I have to think
     this through very carefully, the amount of surveillance each citizen is under
-    is worrisome. 
+    is worrisome.
     </div>
-   
+
     <div>
-        I have a plan but, I can't even tell you or they'll find out.. Just follow me
-        Trust me on this it'll be quick!"
+    I have a plan but, I can't even tell you or they'll find out.. Just follow me
+    Trust me on this it'll be quick!"
     </div>
-   <img
-    src="./images for story/Asset 17.png"
-    alt="The mysterious letter"
-    class="comic-image"
->
+
+    <img
+        src="./images/Asset 17.png"
+        alt="The mysterious letter"
+        class="comic-image"
+    >
+
+</div>
+
 <div class="choices">
     <button onclick="goTo('page2')">
-        Continue →
+        CONTINUE →
     </button>
 </div>
 
@@ -205,22 +211,23 @@ footer {
 
 <div class="panel">
 
-
     <h2>The Plan</h2>
 
     <div class="speech">
     "I'll apply to the Central Surveillance Agency, hopefully I get the job"
-    </div> 
+    </div>
 
     <p>
-They need to know I am trustworthy that way I can send my letter off to 
-Willow and no one will suspect of me.
+    They need to know I am trustworthy that way I can send my letter off to
+    Willow and no one will suspect of me.
     </p>
- <img
-    src="./images for story/Front of building.png"
-    alt="The mysterious letter"
-    class="comic-image"
->
+
+    <img
+        src="./images/Front of building.png"
+        alt="The mysterious letter"
+        class="comic-image"
+    >
+
 </div>
 
 <div class="choices">
@@ -238,142 +245,104 @@ Willow and no one will suspect of me.
 
 <div class="panel">
 
-    <h2>prioritizing </h2>
+    <h2>Prioritizing</h2>
 
     <p>
-    "This Job is killing me but I'm sensing soon I'll get a promotion, 
-    I've read letters all day, still haven't found mines to Willow, crossed 
-    out a lot of them and even deeply investigated some for slander against 
-    our country.. It's surprising to me what others think about this situation. 
-    Some have tried to write in code, but once again I need to earn their trust 
+    "This Job is killing me but I'm sensing soon I'll get a promotion,
+    I've read letters all day, still haven't found mines to Willow, crossed
+    out a lot of them and even deeply investigated some for slander against
+    our country.. It's surprising to me what others think about this situation.
+    Some have tried to write in code, but once again I need to earn their trust
     so I may of may not have thrown others under the bus."
     </p>
 
     <div class="speech">
-    "Once I send that letter off, I'm out of here. "
+    "Once I send that letter off, I'm out of here."
     </div>
 
     <img
-    src="./images for story/night &day working.png"
-    alt="The mysterious letter"
-    class="comic-image"
->
- <img
-    src="./images for story/lots of letter scattered.png"
-    alt="The mysterious letter"
-    class="comic-image"
->
- 
-<p> 
-   "Finally got my promotion, I'm one step closer to finding that letter and sending it off."
-</p>
- <img
-    src="./images for story/promotion signing.png"
-    alt="The mysterious letter"
-    class="comic-image"
->
-<p> 
+        src="./images/night &day working.png"
+        alt="Working day and night"
+        class="comic-image"
+    >
+
+    <img
+        src="./images/ of letter scattered.png"
+        alt="Letters scattered everywhere"
+        class="comic-image"
+    >
+
+    <p>
+    "Finally got my promotion, I'm one step closer to finding that letter and sending it off."
+    </p>
+
+    <img
+        src="./images/ signing.png"
+        alt="Promotion signing"
+        class="comic-image"
+    >
+
+    <p>
     "I wonder what goes through these peoples minds when writting, do they
     think I won't catch the verbal irony? The sarcasm?!"
-</p>
+    </p>
 
-<img
-    src="./images for story/Handwriting on Paper.png"
-    alt="The mysterious letter"
-    class="comic-image"
-> 
-<p> 
-    " I finally came across my letter after hours, weeks and mmonths working it arrived at my desk along
+    <img
+        src="./images/Handwriting on Paper.png"
+        alt="Handwriting on paper"
+        class="comic-image"
+    >
+
+    <p>
+    "I finally came across my letter after hours, weeks and months working in the CSA, it arrived at my desk along
     with other letters needed to be checked, and so I sat there and read that letter,
-    the letter so innocent, so simple minded and hopeful.. I felt disgusted, and so, 
-    like I had done with all the other letters, I sat there and corrected it. "
-</p>
+    the letter that contained such an innocent, so simple minded and hopeful attitude.. I felt disgusted, and so,
+    like I had done with all the others, I sat there and corrected it."
+    </p>
 
 </div>
 
 <div class="choices">
 
-    <button onclick="choose('friend')">
-        CONFESS TO YOUR DISOBEDIENCE
+    <button onclick="goTo('page4')">
+        CONFESS
     </button>
 
-    <button onclick="choose('escape')">
-        THROW THE LETTER OUT AND MOVE ON 
+    <button onclick="goTo('page5')">
+        THROW THE LETTER OUT AND MOVE ON
     </button>
+
+    <button onclick="goTo('page7')">
+        SEND A NEW LETTER TO WILLOW
+    </button>
+
 </div>
 
 <div class="page-number">PAGE 03 / 06</div>
 </section>
 
 
-<!-- PAGE 4 -->
+<!-- PAGE 4: CONFESS ENDING -->
 <section class="page" id="page4">
 
 <div class="panel">
-    <div class="caption">CHAPTER 04 — THE CONSEQUENCES</div>
 
-    <div class="scene" id="choiceImage">🔍</div>
-
-    <h2 id="choiceTitle">Your decision</h2>
-
-    <p id="choiceText"></p>
-</div>
-
-<div class="choices">
-    <button onclick="goTo('page5')">
-        WHAT HAPPENS NEXT? →
-    </button>
-</div>
-
-<div class="page-number">PAGE 04 / 06</div>
-</section>
-
-
-<!-- PAGE 5 -->
-<section class="page" id="page5">
-
-<div class="panel">
-    <div class="caption">CHAPTER 05 — THE FINAL MOMENT</div>
-
-    <div class="scene">⚡ 👁️</div>
-
-    <h2>The Truth Is Near</h2>
-
-    <p id="finalText">
-    The city suddenly goes silent.
-    You realize that the letter was never
-    meant to warn you. It was meant to
-    test you.
+    <p>
+    ...You were taken by authorities and killed due to betrayal for one's country
     </p>
 
-    <div class="speech">
-    "One final choice remains..."
-    </div>
-</div>
+    <img
+        src="./images/handcuffs.png"
+        alt="Handcuffs"
+        class="comic-image"
+    >
 
-<div class="choices">
-    <button onclick="goTo('ending')">
-        REVEAL THE ENDING →
-    </button>
-</div>
+    <img
+        src="./images/tombstone.png"
+        alt="Tombstone"
+        class="comic-image"
+    >
 
-<div class="page-number">PAGE 05 / 06</div>
-</section>
-
-
-<!-- ENDING -->
-<section class="page" id="ending">
-
-<div class="ending">
-    <div class="scene" id="endingImage">📖</div>
-
-    <div class="caption">THE LAST PAGE</div>
-
-    <h2 id="endingTitle">THE END</h2>
-
-    <p id="endingText"></p>
-
-    <h3 id="endingQuote"></h3>
 </div>
 
 <div class="choices">
@@ -382,7 +351,73 @@ Willow and no one will suspect of me.
     </button>
 </div>
 
-<div class="page-number">PAGE 06 / 06</div>
+<div class="page-number">PAGE 04 / 06</div>
+</section>
+
+
+<!-- PAGE 5: HIDE THE LETTER ENDING -->
+<section class="page" id="page5">
+
+<div class="panel">
+
+<img
+        src="./images/clock.png"
+        alt="Clock"
+        class="comic-image"
+    >
+
+    <p id="finalText">
+    "I hid the letter and acted as if there were nothing wrong as the
+    guards passed around me and other collegues."
+    </p>
+
+    
+ <img
+        src="./images/survaillance.png"
+        alt="Clock"
+        class="comic-image"
+    >
+</div>
+
+<div class="choices">
+    <button onclick="restart()">
+        ↻ READ AGAIN
+    </button>
+</div>
+
+<div class="page-number">PAGE 05 / 06</div>
+</section>
+
+
+<!-- PAGE 7: SEND A NEW LETTER ENDING -->
+<section class="page" id="page7">
+
+    <div class="panel">
+
+        <div class="caption">TO WILLOW FROM..</div>
+
+        <h2>THE LETTER</h2>
+
+        <img
+            src="./images/Willow.png"
+            alt="Willow"
+            class="comic-image"
+        >
+
+        <div class="scene">
+            THE END
+        </div>
+
+    </div>
+
+    <div class="choices">
+        <button onclick="restart()">
+            ↻ READ AGAIN
+        </button>
+    </div>
+
+    <div class="page-number">PAGE 07 / 07</div>
+
 </section>
 
 </main>
@@ -394,7 +429,7 @@ MAKE THE RIGHT DECISION
 
 <script>
 
-let selectedChoice = "";
+// NAVIGATION BETWEEN PAGES
 
 function goTo(pageId) {
 
@@ -406,6 +441,7 @@ function goTo(pageId) {
 
     if (nextPage) {
         nextPage.classList.add("active");
+
         window.scrollTo({
             top: 0,
             behavior: "smooth"
@@ -414,126 +450,11 @@ function goTo(pageId) {
 }
 
 
-function choose(choice) {
-
-    selectedChoice = choice;
-
-    const title = document.getElementById("choiceTitle");
-    const text = document.getElementById("choiceText");
-    const image = document.getElementById("choiceImage");
-    const finalText = document.getElementById("finalText");
-
-    if (choice === "truth") {
-
-        title.innerText = "THE ABANDONED BUILDING";
-
-        text.innerText =
-        "You enter the building and discover hundreds of letters. They all have your name written on them. Someone has been watching your life for years.";
-
-        image.innerText = "🏚️ 📂";
-
-        finalText.innerText =
-        "You discover that the building contains the history of a secret organization. The letter was an invitation to uncover everything.";
-
-    }
-
-    else if (choice === "friend") {
-
-        title.innerText = "THE STRANGER";
-
-        text.innerText =
-        "You follow the mysterious stranger through the city. Eventually, they turn around. It's someone you recognize, but they should not be here.";
-
-        image.innerText = "🕵️ 🌃";
-
-        finalText.innerText =
-        "The stranger reveals that they have been protecting you. They know the truth, but telling you could put everyone in danger.";
-
-    }
-
-    else if (choice === "escape") {
-
-        title.innerText = "THE ESCAPE";
-
-        text.innerText =
-        "You decide that none of this is worth the trouble. You throw away the key and return home. But something is waiting for you.";
-
-        image.innerText = "🚶 🌧️";
-
-        finalText.innerText =
-        "You leave the mystery behind. But the following morning, another envelope appears. This time, it has no writing. Only your photograph.";
-
-    }
-
-    goTo("page4");
-}
-
-
-function revealEnding() {
-
-    const title = document.getElementById("endingTitle");
-    const text = document.getElementById("endingText");
-    const quote = document.getElementById("endingQuote");
-    const image = document.getElementById("endingImage");
-
-    if (selectedChoice === "truth") {
-
-        title.innerText = "ENDING 01: THE TRUTH";
-
-        text.innerText =
-        "You publish the documents and expose the organization. The city finally learns what happened. But as you close your computer, a new letter appears.";
-
-        quote.innerText =
-        '"The truth was only the beginning."';
-
-        image.innerText = "📚 🔓";
-
-    }
-
-    else if (selectedChoice === "friend") {
-
-        title.innerText = "ENDING 02: THE SACRIFICE";
-
-        text.innerText =
-        "You decide to trust the stranger. Together, you disappear before sunrise. Your old life is gone, but you finally understand why you were chosen.";
-
-        quote.innerText =
-        '"Some secrets are worth protecting."';
-
-        image.innerText = "🌅 🤝";
-
-    }
-
-    else {
-
-        title.innerText = "ENDING 03: THE LOOP";
-
-        text.innerText =
-        "You thought you escaped the mystery. But when you open your front door, you find the exact same envelope from the beginning of the story.";
-
-        quote.innerText =
-        '"Every story has a beginning. Not every story has an end."';
-
-        image.innerText = "✉️ 🔁";
-
-    }
-
-    goTo("ending");
-}
-
+// RESTART THE STORY
 
 function restart() {
-
-    selectedChoice = "";
     goTo("page1");
-
 }
-
-
-// Connect the final button to the correct ending.
-document.querySelector(
-    "#page5 button"
-).onclick = revealEnding;
 
 </script>
 
