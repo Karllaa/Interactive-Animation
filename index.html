@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Red Pen</title>
+
+<style>
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #111;
+    font-family: Georgia, serif;
+}
+
+header {
+    background: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    margin: 0;
+    letter-spacing: 5px;
+}
+
+header p {
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+main {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+.page {
+    display: none;
+    animation: appear 0.5s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+.scene {
+    min-height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 60px;
+    background:
+    radial-gradient(circle, #ffffff 1px, transparent 2px);
+    background-size: 8px 8px;
+    background-color: #ddd;
+    border: 4px solid black;
+    margin: 15px 0;
+    padding: 20px;
+}
+
+.caption {
+    display: inline-block;
+    background: #f5e8a6;
+    border: 3px solid black;
+    padding: 12px;
+    font-weight: bold;
+    margin: 10px 0;
+    box-shadow: 3px 3px black;
+}
+
+.speech {
+    background: rgb(255, 255, 255);
+    border: 3px solid black;
+    border-radius: 50%;
+    padding: 20px;
+    text-align: center;
+    max-width: 300px;
+    margin: 15px auto;
+    font-style: italic;
+    box-shadow: 3px 3px black;
+}
+
+button {
+    background: #111;
+    color: white;
+    border: 3px solid black;
+    padding: 13px 20px;
+    margin: 7px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #c62828;
+    transform: translateY(-3px);
+    box-shadow: 4px 4px black;
+}
+
+a {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.choices {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.page-number {
+    text-align: right;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+.ending {
+    background: #111;
+    color: white;
+    padding: 30px;
+    border: 5px solid #c62828;
+    text-align: center;
+}
+
+.ending h2 {
+    font-size: 38px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+.comic-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>THE LETTER</h1>
+    <p>YOUR CHOICES MATTER</p>
+</header>
+
+<main>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+
+<div class="panel">
+
+    <div>
+    "Willow needs to know what's going on here, after all its been so long
+    since she wrote to me she must be wondering how her family and I are doing,
+    she was one of the lucky ones who were able to escape this. But I have to think
+    this through very carefully, the amount of surveillance each citizen is under
+    is worrisome.
+    </div>
+
+    <div>
+    I have a plan but, I can't even tell you or they'll find out.. Just follow me
+    Trust me on this it'll be quick!"
+    </div>
+
+    <img
+        src="./images/Asset 17.png"
+        alt="The mysterious letter"
+        class="comic-image"
+    >
+
+</div>
+
+<div class="choices">
+    <button onclick="goTo('page2')">
+        CONTINUE →
+    </button>
+</div>
+
+<div class="page-number">PAGE 01 / 06</div>
+</section>
+
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+
+<div class="panel">
+
+    <h2>The Plan</h2>
+
+    <div class="speech">
+    "I'll apply to the Central Surveillance Agency, hopefully I get the job"
+    </div>
+
+    <p>
+    They need to know I am trustworthy that way I can send my letter off to
+    Willow and no one will suspect of me.
+    </p>
+
+    <img
+        src="./images/Front of building.png"
+        alt="The mysterious letter"
+        class="comic-image"
+    >
+
+</div>
+
+<div class="choices">
+    <button onclick="goTo('page3')">
+        CONTINUE →
+    </button>
+</div>
+
+<div class="page-number">PAGE 02 / 06</div>
+</section>
+
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+
+<div class="panel">
+
+    <h2>Prioritizing</h2>
+
+    <p>
+    "This Job is killing me but I'm sensing soon I'll get a promotion,
+    I've read letters all day, still haven't found mines to Willow, crossed
+    out a lot of them and even deeply investigated some for slander against
+    our country.. It's surprising to me what others think about this situation.
+    Some have tried to write in code, but once again I need to earn their trust
+    so I may of may not have thrown others under the bus."
+    </p>
+
+    <div class="speech">
+    "Once I send that letter off, I'm out of here."
+    </div>
+
+    <img
+        src="./images/night &day working.png"
+        alt="Working day and night"
+        class="comic-image"
+    >
+
+    <img
+        src="./images/ of letter scattered.png"
+        alt="Letters scattered everywhere"
+        class="comic-image"
+    >
+
+    <p>
+    "Finally got my promotion, I'm one step closer to finding that letter and sending it off."
+    </p>
+
+    <img
+        src="./images/ signing.png"
+        alt="Promotion signing"
+        class="comic-image"
+    >
+
+    <p>
+    "I wonder what goes through these peoples minds when writting, do they
+    think I won't catch the verbal irony? The sarcasm?!"
+    </p>
+
+    <img
+        src="./images/Handwriting on Paper.png"
+        alt="Handwriting on paper"
+        class="comic-image"
+    >
+
+    <p>
+    "I finally came across my letter after hours, weeks and months working in the CSA, it arrived at my desk along
+    with other letters needed to be checked, and so I sat there and read that letter,
+    the letter that contained such an innocent, so simple minded and hopeful attitude.. I felt disgusted, and so,
+    like I had done with all the others, I sat there and corrected it."
+    </p>
+
+</div>
+
+<div class="choices">
+
+    <button onclick="goTo('page4')">
+        CONFESS
+    </button>
+
+    <button onclick="goTo('page5')">
+        THROW THE LETTER OUT AND MOVE ON
+    </button>
+
+    <button onclick="goTo('page7')">
+        SEND A NEW LETTER TO WILLOW
+    </button>
+
+</div>
+
+<div class="page-number">PAGE 03 / 06</div>
+</section>
+
+
+<!-- PAGE 4: CONFESS ENDING -->
+<section class="page" id="page4">
+
+<div class="panel">
+
+    <p>
+    ...You were taken by authorities and killed due to betrayal for one's country
+    </p>
+
+    <img
+        src="./images/handcuffs.png"
+        alt="Handcuffs"
+        class="comic-image"
+    >
+
+    <img
+        src="./images/tombstone.png"
+        alt="Tombstone"
+        class="comic-image"
+    >
+
+</div>
+
+<div class="choices">
+    <button onclick="restart()">
+        ↻ READ AGAIN
+    </button>
+</div>
+
+<div class="page-number">PAGE 04 / 06</div>
+</section>
+
+
+<!-- PAGE 5: HIDE THE LETTER ENDING -->
+<section class="page" id="page5">
+
+<div class="panel">
+
+<img
+        src="./images/clock.png"
+        alt="Clock"
+        class="comic-image"
+    >
+    
+    <p id="finalText">
+    "I hid the letter and acted as if there were nothing wrong as the
+    guards passed around me and other collegues."
+    </p>
+
+    
+ <img
+        src="./images/survaillance.png"
+        alt="Clock"
+        class="comic-image"
+    >
+</div>
+
+<div class="choices">
+    <button onclick="restart()">
+        ↻ READ AGAIN
+    </button>
+</div>
+
+<div class="page-number">PAGE 05 / 06</div>
+</section>
+
+
+<!-- PAGE 7: SEND A NEW LETTER ENDING -->
+<section class="page" id="page7">
+
+    <div class="panel">
+
+        <div class="caption">TO WILLOW FROM..</div>
+
+        <h2>THE LETTER</h2>
+
+        <img
+            src="./images/Willow.png"
+            alt="Willow"
+            class="comic-image"
+        >
+
+        <div class="scene">
+            THE END
+        </div>
+
+    </div>
+
+    <div class="choices">
+        <button onclick="restart()">
+            ↻ READ AGAIN
+        </button>
+    </div>
+
+    <div class="page-number">PAGE 07 / 07</div>
+
+</section>
+
+</main>
+
+<footer>
+MAKE THE RIGHT DECISION
+</footer>
+
+
+<script>
+
+// NAVIGATION BETWEEN PAGES
+
+function goTo(pageId) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    const nextPage = document.getElementById(pageId);
+
+    if (nextPage) {
+        nextPage.classList.add("active");
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+}
+
+
+// RESTART THE STORY
+
+function restart() {
+    goTo("page1");
+}
+
+</script>
+
+</body>
+</html>
